@@ -1,0 +1,2 @@
+external_order_id,ordered_at,total_amount
+DEMO-INVALID,2026-11-14T18:30:00+01:00,abc

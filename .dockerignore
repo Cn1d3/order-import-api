@@ -1,0 +1,7 @@
+target/
+.git/
+.idea/
+idea_backup/
+idea-backup/
+*.iml
+.env

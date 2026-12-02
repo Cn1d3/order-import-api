@@ -1,0 +1,3 @@
+external_order_id,ordered_at,total_amount
+DEMO-ROLLBACK,2026-11-14T18:30:00+01:00,50.00
+DEMO-001,2026-11-14T19:00:00+01:00,75.00
