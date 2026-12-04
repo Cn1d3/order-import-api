@@ -1,4 +1,4 @@
-# Order Import & Reporting API
+# Order Import & Reporting API  [![CI](https://github.com/Cn1d3/order-import-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Cn1d3/order-import-api/actions/workflows/ci.yml)
 
 A Spring Boot REST API for importing orders from CSV files, browsing stored orders, and retrieving summary reports.
 
