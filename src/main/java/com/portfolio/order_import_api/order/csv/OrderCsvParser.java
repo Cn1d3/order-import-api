@@ -30,6 +30,14 @@ public class OrderCsvParser {
                     "ordered_at",
                     "total_amount"
             );
+            Set<String> seenHeaders = new HashSet<>();
+            for (String header : parser.getHeaderNames()) {
+                if(!seenHeaders.add(header)){
+                    throw new CsvImportException(
+                            "CSV header contains duplicate column: " + header
+                    );
+                }
+            }
             for (String header : requiredHeaders) {
                 if (!parser.getHeaderMap().containsKey(header)) {
                     throw new CsvImportException(

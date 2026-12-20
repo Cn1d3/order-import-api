@@ -32,3 +32,8 @@ jobs:
 
       - name: Build and run tests
         run: ./mvnw --batch-mode --no-transfer-progress clean verify
+
+      - name: Build and run tests
+        env:
+          MVNW_VERBOSE: 'true'
+        run: ./mvnw --batch-mode --no-transfer-progress clean verify

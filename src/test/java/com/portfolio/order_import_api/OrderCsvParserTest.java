@@ -350,4 +350,22 @@ public class OrderCsvParserTest {
                 error.getMessage()
         );
     }
+
+    @Test
+    void rejectsDuplicateCsvHeadersWithAClearMessage() {
+        String csv = """
+            external_order_id,ordered_at,total_amount,total_amount
+            FIX-001,2026-11-14T18:30:00+01:00,10.00,999.00
+            """;
+
+        CsvImportException error = assertThrows(
+                CsvImportException.class,
+                () -> new OrderCsvParser().parse(new StringReader(csv))
+        );
+
+        assertEquals(
+                "CSV header contains duplicate column: total_amount",
+                error.getMessage()
+        );
+    }
 }
